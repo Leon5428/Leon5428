@@ -234,4 +234,6 @@ PNG、JPEG、SVG 等浏览器格式，不能直接用 PDF 当图片。
 及目录写入权限后重试；不需要删除整个 `Output` 或默认以管理员身份运行。
 不要手改生成文件；应修改 `.tex`、元数据或模板后重新构建。
 
-备案入口保留在三个页面模板（`index.html`、`category.html`、`article.html`）的页脚中，当前显示备案号 `鲁ICP备2026016426号-3` 并链接工信部备案系统；编号变更时同步修改这三个模板并重新构建。
+备案入口保留在三个页面模板（`index.html`、`category.html`、`article.html`）的页脚 `.beian-links` 容器中，当前显示 ICP 备案号 `鲁ICP备2026016426号-3` 并链接工信部备案系统；编号变更时同步修改这三个模板并重新构建。
+
+公安联网备案与 ICP 备案是两套独立系统（全国互联网安全管理服务平台 `https://beian.mps.gov.cn`）。审核通过后在该平台【我的 → 我的网站 → 详情】复制“备案编号 HTML 代码”、下载“备案编号图标”：图标存为 `WebCode/assets/icons/beian-police.png`，再把三个模板页脚中的注释块替换为平台代码并重新构建。备案号未下发前不得在页面显示占位编号。页脚样式（`.beian-links`、`.police-icon`）在 `css/base.css`。

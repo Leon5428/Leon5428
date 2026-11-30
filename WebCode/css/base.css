@@ -57,10 +57,15 @@ button, input { font: inherit; }
 .footer-container .footer-quote { margin: 0; font-style: italic; }
 .icp-link { color: var(--muted); font-size: 12px; }
 .icp-link:hover { color: var(--accent); }
+.beian-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.beian-links a { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-size: 12px; text-decoration: none; }
+.beian-links a:hover { color: var(--accent); }
+.police-icon { width: 16px; height: 16px; flex-shrink: 0; }
 
 @media (max-width: 900px) {
     .main-nav { gap: 20px; }
     .header-container { gap: 24px; }
+    .logo { font-size: 26px; }
 }
 @media (max-width: 760px) {
     .header-container { flex-direction: column; align-items: flex-start; gap: 4px; padding-top: 20px; }

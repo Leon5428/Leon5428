@@ -488,7 +488,7 @@ def copy_static_file(source: Path, destination: Path) -> None:
 
 
 def page_values(categories: list[Category], category: Category, page: str, title: str) -> dict[str, str]:
-    return {"page_title": escape(f"{title} | LeonBlog"), "title": escape(title),
+    return {"page_title": escape(f"{title} | 潘小工的小屋"), "title": escape(title),
             "home_url": relative_url(page, "index.html"),
             "stylesheet_url": relative_url(page, "css/article.css"),
             "article_script_url": relative_url(page, "assets/article-nav.js"),
@@ -584,7 +584,7 @@ def generate(root: Path, stage: Path, categories: list[Category], pandoc: str,
                     values.update(toc_visibility="", article_layout_class="")
                 values["breadcrumbs"] += ('<span class="meta-divider" aria-hidden="true">/</span>'
                                           f'<a href="{relative_url(chapter.output, subject_index)}">{escape(subject.title)}</a>')
-                values["page_title"] = escape(f"{chapter.title} · {subject.title} | LeonBlog")
+                values["page_title"] = escape(f"{chapter.title} · {subject.title} | 潘小工的小屋")
                 if math:
                     script_url = mathjax_url if urlsplit(mathjax_url).scheme else relative_url(chapter.output, mathjax_url)
                     values["math_script"] = f'<script defer src="{escape(script_url, quote=True)}"></script>'
